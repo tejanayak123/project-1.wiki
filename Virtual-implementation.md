@@ -10,4 +10,4 @@
 
 |SI.No|Part Name|Material with which the part is made up of|**Specifications of the part** |Quentity required|Fabrication process if needed|
 |-----|---------|------------------------------------------|-------------------------------|-----------------|-----------------------------|
-|1|IR Sensor|-|5V sense up to 3-4cm|2|-|
+|1|IR Sensor|   -   |5V sense up to 3-4cm|   2   |   -   |

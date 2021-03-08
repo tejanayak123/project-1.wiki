@@ -15,6 +15,6 @@
 |3|Jumper wire|-|male to male and male to female|10|-|
 |4|Dc geared motar|-||2|-|
 |5|Cantainer|Glass|1 litre capacity|1|-|
-|6|Housing of micro controller|Acrylic sheet|(10*10*10)cm|Laser cutting|
+|6|Housing of micro controller|Acrylic sheet|(10*10*10)cm|1|Laser cutting|
 |7|LED|-|Red colour|1|-|
 
